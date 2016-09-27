@@ -1,2 +1,1 @@
-Welcome to the aspnet-core-react-template wiki!
-
+- [Lessons Learned](/Lessons-Learned)
