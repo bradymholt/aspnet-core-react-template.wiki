@@ -1,0 +1,10 @@
+- Had trouble with Docker without `.UseUrls("http://0.0.0.0:5000")` in Program.cs
+- Had to use older version of react-hot-loader for Webpack HMR: `"react-hot-loader": "1.3.0",`
+- `ASPNETCORE_ENVIRONMENT` is Production by default
+- `NODE_PATH=../node_modules/` needed when nodule_modules was in parent directory of dotnet app for UseWebpackDevMiddleware to work
+- Had to override require and not require .css files in mocha tests.  Webpack uses these but node has not idea how to load css.
+- Use new `npm install @types/chai` to get types rather than typings
+- Getting debugger to work on xUnit project was not trival.  Got it working though: http://stackoverflow.com/a/39561376/626911 . Although, I think I will probably just use the "debug test" link in VS Code (http://stackoverflow.com/a/38372628/626911).
+- Webpack config is hard.  But, when it works it's magic.
+- Enzyme slowed down tsc a lot.  Added  "skipLibCheck": true. to tsconfig.json and that fixed it.
+- Needed devtoolModuleFilenameTemplate and devtoolFallbackModuleFilenameTemplate to get vscode debugging working with webpack bundle: http://stackoverflow.com/questions/37885749/is-it-possible-to-remove-sourcescontent-from-webpack-source-map
